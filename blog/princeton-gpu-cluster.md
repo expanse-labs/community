@@ -1,7 +1,7 @@
 ---
 title: "Why Princeton's GPU cluster sat idle while jobs queued for days"
 description: A 10 day, 100 ms study of a 319 GPU research cluster, and why its idle GPUs, wrong time requests and the case for sharing GPUs all come back to the guess every job starts with.
-date: 2026-12-04
+date: 2026-11-29
 author: Ismaeel Bashir
 github: ismaeelbashir03
 tags: [research, hpc, gpu]
