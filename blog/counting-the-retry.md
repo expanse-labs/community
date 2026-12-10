@@ -4,7 +4,7 @@ description: Ten jobs and two memory reservations show why I changed how I compa
 date: 2026-12-07
 author: Ismaeel Bashir
 github: ismaeelbashir03
-tags: [hpc, scheduling, memory]
+tags: [hpc]
 images:
   alt: Asking for less cost more. Ten 1-hour jobs where reserving 8 GB triggers 3 OOM retries (128 GB-hours total) compared to 120 GB-hours when reserving 12 GB.
   social: images/counting-the-retry/social.png

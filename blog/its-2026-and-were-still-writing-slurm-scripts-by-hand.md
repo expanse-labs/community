@@ -3,7 +3,7 @@ title: It's 2026 and We're Still Writing SLURM Scripts by Hand
 description: Why the friction between scientific intent and cluster execution remains one of the most solvable hard problems in research computing.
 date: 2026-02-28
 author: Ismaeel Bashir
-tags: [hpc, slurm]
+tags: [hpc]
 image: https://raw.githubusercontent.com/expanse-labs/community/main/blog/images/slurm-scripts-by-hand/header-desktop.jpg
 imageAlt: A Slurm batch script with its resource requests marked as guesses
 draft: false
