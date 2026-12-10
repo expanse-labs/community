@@ -4,7 +4,7 @@ description: We gave eight frontier models the code and submission script of 665
 date: 2026-06-02
 author: Ismaeel Bashir
 github: ismaeelbashir03
-tags: [benchmark, hpc]
+tags: [research]
 images:
   alt: Median error of eight frontier models and Expanse when predicting the runtime and peak memory of 665 real HPC jobs
   social: images/frontier-models-guess-at-compute/social.png

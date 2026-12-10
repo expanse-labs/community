@@ -4,7 +4,7 @@ description: How an early version of Expanse's prediction model was built and me
 date: 2026-10-27
 author: Ismaeel Bashir
 github: ismaeelbashir03
-tags: [research, hpc]
+tags: [research]
 images:
   alt: Ranking accuracy and median runtime error of an early Expanse model against conventional baselines on a month of real HPC workloads
   social: images/measured-on-a-national-supercomputer/social.png

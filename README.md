@@ -20,7 +20,7 @@ description: One-sentence summary, used for the meta description and index cards
 date: 2026-02-28
 author: Full Name
 github: github-username   # optional, links the byline
-tags: [hpc, slurm]
+tags: [hpc]               # choose one primary category: hpc, research or company
 draft: false              # true = in repo, not published
 featured: false           # true = ordered before other posts on the blog index
 ---
