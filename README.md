@@ -20,11 +20,23 @@ description: One-sentence summary, used for the meta description and index cards
 date: 2026-02-28
 author: Full Name
 github: github-username   # optional, links the byline
-tags: [hpc, slurm]
+tags: [hpc]               # only hpc, research or company; see "Tags" below
 draft: false              # true = in repo, not published
 featured: false           # true = ordered before other posts on the blog index
 ---
 ```
+
+### Tags
+
+Use only these tags, one or two per post:
+
+- `hpc`: clusters, schedulers, Slurm, Kubernetes and GPUs
+- `research`: papers, studies and benchmarks
+- `company`: news about Expanse itself
+
+The blog index builds its filter buttons from every tag in use, plus "All", so any other tag adds a button. A new
+tag needs the team's agreement first, and is added to this list in the same pull request as the first post that
+uses it.
 
 ### Images
 

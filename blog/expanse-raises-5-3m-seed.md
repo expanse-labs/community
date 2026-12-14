@@ -4,7 +4,7 @@ description: Why we started Expanse, and what the $5.3M seed led by Crane Ventur
 date: 2026-09-16
 author: Ismaeel Bashir
 github: ismaeelbashir03
-tags: [company, funding]
+tags: [company]
 images:
   alt: The four Expanse co-founders
   social: images/expanse-raises-5-3m-seed/social.jpg
